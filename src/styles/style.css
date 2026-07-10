@@ -1,0 +1,298 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ================= GLOBAL ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+  overflow-x: hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  background: rgba(15, 23, 42, 0.92);
+  backdrop-filter: blur(10px);
+  transition: 0.4s;
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  color: white !important;
+}
+
+.nav-link {
+  color: white !important;
+  margin-left: 18px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #ffc107;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* ================= HERO ================= */
+
+#home {
+  padding-top: 90px;
+  background: linear-gradient(135deg, #0f172a, #2563eb);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  animation: fadeInUp 1s ease;
+}
+
+.hero-text {
+  margin: 25px 0;
+  font-size: 1.1rem;
+  color: #f1f5f9;
+  animation: fadeInUp 1.3s ease;
+}
+
+.hero-btn {
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  transform: translateY(-5px);
+}
+
+.hero-image {
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  transition: 0.5s;
+  animation: fadeIn 1.5s ease;
+}
+
+.hero-image:hover {
+  transform: scale(1.05);
+}
+
+/* ================= ABOUT ================= */
+
+#about {
+  background: white;
+  padding: 80px 0;
+}
+
+#about img {
+  transition: 0.5s;
+}
+
+#about img:hover {
+  transform: scale(1.03);
+}
+
+.card {
+  transition: 0.4s;
+  border-radius: 15px;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* ================= SERVICES ================= */
+
+#services {
+  background: #f8f9fa;
+  padding: 80px 0;
+}
+
+.service-card {
+  background: white;
+  border-radius: 20px;
+  transition: 0.4s;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.service-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+}
+
+.service-icon {
+  font-size: 60px;
+  transition: 0.4s;
+}
+
+.service-card:hover .service-icon {
+  transform: scale(1.2) rotate(10deg);
+}
+
+/* ================= STATS ================= */
+
+#stats {
+  background: linear-gradient(135deg, #2563eb, #0f172a);
+  color: white;
+  padding: 80px 0;
+}
+
+#stats h2 {
+  transition: 0.3s;
+}
+
+#stats h2:hover {
+  transform: scale(1.1);
+  color: #ffd43b;
+}
+
+/* ================= TESTIMONIALS ================= */
+
+#testimonials {
+  padding: 80px 0;
+}
+
+.testimonial-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  transition: 0.4s;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+}
+
+/* ================= CONTACT ================= */
+
+#contact {
+  background: white;
+  padding: 80px 0;
+}
+
+.contact-form {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form input,
+.contact-form textarea {
+  border-radius: 10px;
+}
+
+.contact-form button {
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  transform: scale(1.03);
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  background: #0f172a;
+  color: white;
+  padding: 30px 0;
+}
+
+.footer hr {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: 3rem;
+    text-align: center;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .hero-btn {
+    margin-bottom: 10px;
+  }
+
+  .navbar-nav {
+    text-align: center;
+    margin-top: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 2.3rem;
+  }
+
+  .hero-btn {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .service-icon {
+    font-size: 50px;
+  }
+
+  .navbar-brand {
+    font-size: 1.4rem;
+  }
+}
